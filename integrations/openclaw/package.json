@@ -60,7 +60,7 @@
     "@types/node": "^22.15.0",
     "eslint": "9.39.4",
     "globals": "16.4.0",
-    "openclaw": "2026.9.3",
+    "openclaw": "2026.12.2",
     "prettier": "3.0.0",
     "typescript": "^5.9.2",
     "typescript-eslint": "8.59.3"
